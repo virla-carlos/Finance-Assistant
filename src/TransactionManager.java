@@ -39,6 +39,16 @@ public class TransactionManager {
                 totalIncome = totalIncome.add(collectionManager.get(i).getAmount());
             }
         }
-        System.out.printf("\nTeste de calculo do total de receitas: \n%s",totalIncome);
+        System.out.printf("\nTeste de calculo do total de receitas: \n%s\n",totalIncome);
+    }
+
+    public void calcExpense(){
+        BigDecimal totalExpense = BigDecimal.ZERO;
+        for (int i = 0; i < collectionManager.size(); i++){
+            if (collectionManager.get(i).getType().equals(TransactionType.EXPENSE)){
+                totalExpense = totalExpense.add(collectionManager.get(i).getAmount());
+            }
+        }
+        System.out.printf("\nTeste de calculo do total de despesas: \n%s\n",totalExpense);
     }
 }

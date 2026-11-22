@@ -8,14 +8,14 @@ public class Main{
                 "Pix",
                 new BigDecimal("280.99"),
                 LocalDate.of(2026, 11, 16),
-                TransactionType.INCOME
+                TransactionType.EXPENSE
         );
 
         Transaction secondTransaction = new Transaction(
                 "Supermercado",
                 new BigDecimal("150.58"),
                 LocalDate.of(2026,11,5),
-                TransactionType.INCOME
+                TransactionType.EXPENSE
         );
 
         Transaction threeTransaction = new Transaction(
@@ -34,5 +34,6 @@ public class Main{
 
 
         teste.sumIncome();
+        teste.calcExpense();
     }
 }
