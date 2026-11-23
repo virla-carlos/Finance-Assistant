@@ -8,7 +8,7 @@ public class Main{
                 "Pix",
                 new BigDecimal("280.99"),
                 LocalDate.of(2026, 11, 16),
-                TransactionType.EXPENSE
+                TransactionType.INCOME
         );
 
         Transaction secondTransaction = new Transaction(
@@ -20,9 +20,9 @@ public class Main{
 
         Transaction threeTransaction = new Transaction(
                 "Steam",
-                new BigDecimal("100.00"),
+                new BigDecimal("130.41"),
                 LocalDate.of(2026, 11, 17),
-                TransactionType.INCOME
+                TransactionType.EXPENSE
         );
 
         TransactionManager teste = new TransactionManager();
@@ -32,8 +32,8 @@ public class Main{
         teste.addTransaction(threeTransaction);
         teste.displayTransaction();
 
-
-        teste.sumIncome();
-        teste.calcExpense();
+        System.out.println("\n" + teste.calcIncome());
+        System.out.println(teste.calcExpense());
+        System.out.println(teste.calcSaldo());
     }
 }
